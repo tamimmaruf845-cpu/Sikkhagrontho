@@ -1622,3 +1622,40 @@ h4,
   50% { filter: brightness(1.15) drop-shadow(0 0 8px rgba(255,220,100,0.8)); }
 }
 .brand { display: flex; align-items: center; }
+
+
+/*** Mobile Responsive Fixes ***/
+
+@media (max-width: 768px) {
+  html, body { overflow-x: clip; }
+
+  /* Hero */
+  #home { padding-left: 20px !important; padding-right: 20px !important; padding-bottom: 50px !important; }
+  #home h1 { font-size: 34px !important; }
+
+  /* Mid banner */
+  .banner-carousel { aspect-ratio: 4 / 5 !important; }
+  .banner-slide > div:last-of-type { padding: 20px !important; max-width: 100% !important; }
+  .banner-slide h2 { font-size: 22px !important; }
+
+  /* Coverflow */
+  .cf-box { padding: 30px 10px; }
+  .cf-title { font-size: 26px; }
+  .cf-stage { height: 420px; }
+  .cf-card { width: 220px; height: 293px; }
+  .cf-prev { left: 5px; }
+  .cf-next { right: 5px; }
+
+  /* NASA banner logo cards */
+  #logo-cards-section { flex-wrap: wrap !important; }
+  .logo-card { width: 150px; height: 85px; }
+  .logo-card img { width: 100px; }
+
+  /* Mission section */
+  #mission-section { padding: 50px 20px !important; }
+  #mission-section > div:nth-of-type(2) { flex-direction: column !important; gap: 30px !important; }
+
+  /* Expedition banner */
+  #feature-banner-section { padding: 25px !important; }
+  #feature-banner-section h2 { font-size: 28px !important; }
+}
