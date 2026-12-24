@@ -1659,3 +1659,30 @@ h4,
   #feature-banner-section { padding: 25px !important; }
   #feature-banner-section h2 { font-size: 28px !important; }
 }
+
+.navbar.nav-transparent,
+.navbar.nav-transparent.nav-solid {
+  background: transparent !important;
+  overflow: visible !important;
+  box-shadow: none !important;
+  border: none !important;
+  backdrop-filter: none !important;
+}
+.navbar.nav-transparent::before,
+.navbar.nav-transparent.nav-solid::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 150px;
+  background: linear-gradient(to bottom,
+    rgba(0,0,0,0.9) 0%,
+    rgba(0,0,0,0.75) 15%,
+    rgba(0,0,0,0.5) 35%,
+    rgba(0,0,0,0.25) 55%,
+    rgba(0,0,0,0.1) 75%,
+    rgba(0,0,0,0) 100%);
+  pointer-events: none;
+  z-index: -1;
+}

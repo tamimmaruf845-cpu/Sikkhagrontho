@@ -81,6 +81,7 @@
 
     <!-- Navbar -->
 <nav class="navbar">
+    
     <div class="container navbar-content">
         <a href="#" class="brand" id="nav-brand">
             <img src="Sikkha.pic/tree.jpeg" class="nav-tree" alt="">
@@ -104,90 +105,141 @@
 
     <!-- Main Content -->
     <main>
+        
         <!-- Hero Section -->
-        <section id="home" class="hero" style="position: relative; width: 100%; min-height: 100vh; overflow: hidden; display: flex; align-items: flex-end; justify-content: flex-start; padding-bottom: 80px; padding-left: 60px; background: #000;">
-            <!-- Background Image -->
-            <img src="Sikkha.pic/victory.jpeg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; z-index: 0;">
+<style>
+  #home.hero-x { position: relative; width: 100%; min-height: 100vh; overflow: hidden; display: flex; align-items: flex-end; justify-content: flex-start; padding: 0 0 55px 18vw; box-sizing: border-box; background: #000; }
+  #home .hx-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; z-index: 0; }
+  #home .hx-shade { position: absolute; inset: 0; z-index: 1; background: linear-gradient(to bottom, rgba(0,0,0,.25) 0%, rgba(0,0,0,.35) 45%, rgba(0,0,0,.95) 100%); }
+  #home .hx-content { position: relative; z-index: 2; max-width: 64vw; text-align: left; }
+  #home .hx-label { color: #fff; font-size: 15px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; margin: 0 0 18px; }
+  #home .hx-title { color: #fff; font-size: 46px; font-weight: 800; letter-spacing: 2px; line-height: 1.15; text-transform: uppercase; margin: 0 0 18px; }
+  #home .hx-text { color: rgba(255,255,255,.92); font-size: 16px; line-height: 1.65; margin: 0 0 22px; }
+  #home .hx-btn { display: inline-block; border: 2px solid #fff; color: #fff; background: transparent; font-size: 13px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; padding: 16px 24px; transition: all .3s ease; }
 
-            <!-- Dark Overlay — Left Side -->
-            <div style="position: absolute; inset: 0; background: linear-gradient(to right, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.0) 100%); z-index: 1;"></div>
+  @media (max-width: 768px) {
+    #home.hero-x { padding: 0 22px 40px 22px; }
+    #home .hx-content { max-width: 100%; }
+    #home .hx-title { font-size: 32px; }
+    #home .hx-text { font-size: 15px; }
+  }
+</style>
 
-            <!-- Bottom Left Content -->
-            <div style="position: relative; z-index: 2; padding: 0; max-width: 600px; text-align: left; margin-left: 0; margin-right: auto;">
-                <h1 style="color: #ffffff; font-size: 52px; font-weight: 900; text-transform: uppercase; letter-spacing: -1px; line-height: 1.1; margin-bottom: 16px; text-align: left;">বিজয়ের মাস</h1>
-                <p style="color: rgba(255,255,255,0.8); font-size: 16px; margin-bottom: 28px; text-align: left;">ডিসেম্বর—বাঙালির গৌরব, আত্মত্যাগ ও বিজয়ের এক অনন্য অধ্যায়। দীর্ঘ নয় মাসের রক্তক্ষয়ী মুক্তিযুদ্ধের মধ্য দিয়ে ১৯৭১ সালের ১৬ ডিসেম্বর অর্জিত হয়েছিল আমাদের মহান বিজয়। এই বিজয় কেবল একটি ভূখণ্ডের স্বাধীনতা নয়, এটি একটি জাতির সাহস, আত্মমর্যাদা ও অদম্য প্রত্যয়ের প্রতীক।</p>
-                <a href="https://en.wikipedia.org/wiki/Bangladesh" target="_blank" style="display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 1px solid rgba(255,255,255,0.6); color: #ffffff; font-size: 14px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 14px 28px; text-decoration: none; transition: all 0.3s ease;"
-                    onmouseover="this.style.background='#014834'; this.style.color='#F42A41'"
-                        onmouseout="this.style.background='transparent'; this.style.color='#ffffff'">◉ BANGLADESH</a>
+<section id="home" class="hero hero-x">
+    <img class="hx-bg" src="Sikkha.pic/victory.jpeg" alt="">
+    <div class="hx-shade"></div>
 
-        </section>
-
-        <!-- NEW: Mid Feature Banner Carousel Section -->
-<div id="mid-feature-banner" class="home-only-section" style="width: 100%; padding: 15px 8px; background: #ffffff;">
-    <div class="banner-carousel" style="position: relative; width: 100%; max-width: 1520px; margin: 0 auto; border-radius: 16px; overflow: hidden; background: #000000; aspect-ratio: 16 / 7.2; box-shadow: 0 10px 30px rgba(0,0,0,0.08);">
-
-        <!-- Slide 1: Black Holes -->
-        <div class="banner-slide active" style="position: absolute; inset: 0; opacity: 1; pointer-events: auto; transition: opacity 1s ease;">
-            <img src="https://img.youtube.com/vi/_yT0QLD4B-U/maxresdefault.jpg" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
-            <div style="position: absolute; inset: 0; background: linear-gradient(to left, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.0) 100%);"></div>
-            <div style="position: absolute; top: 0; right: 0; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 20px 50px; max-width: 550px;">
-                <h2 style="color: #ffffff; font-size: 34px; font-weight: 900; text-transform: uppercase; letter-spacing: -1px; line-height: 1.1; margin-bottom: 14px;">Take a space selfie</h2>
-                <p style="color: rgba(255,255,255,0.8); font-size: 14px; line-height: 1.6; margin-bottom: 22px;">Take a selfie in space by Mark Rober's SAT GUS satellite !</p>
-                <a href="https://www.spaceselfie.com/" target="_blank" style="display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 1px solid rgba(255,255,255,0.6); color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; text-decoration: none; transition: all 0.3s ease;"
-                    onmouseover="this.style.background='#ffffff'; this.style.color='#1b7cb9'"
-                    onmouseout="this.style.background='transparent'; this.style.color='#ffffff'">VISIT</a>
-            </div>
-        </div>
-
-        <!-- Slide 2: Gravity -->
-        <div class="banner-slide" style="position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: opacity 1s ease;">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-4TtIzT0OJsUzo3Dk9NYwu1clAkR82vqS7xOSuticXZZu-TMItseyVQQ&s=10git " style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
-            <div style="position: absolute; inset: 0; background: linear-gradient(to left, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.0) 100%);"></div>
-            <div style="position: absolute; top: 0; right: 0; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 20px 50px; max-width: 550px;">
-                <h2 style="color: #ffffff; font-size: 34px; font-weight: 900; text-transform: uppercase; letter-spacing: -1px; line-height: 1.1; margin-bottom: 14px;">Interactive Simulations for Science and Math</h2>
-                <p style="color: rgba(255,255,255,0.8); font-size: 14px; line-height: 1.6; margin-bottom: 22px;">PhET sims are based on extensive education research and engage students through an intuitive, game-like environment where students learn through exploration and discovery.</p>
-                <a href="https://phet.colorado.edu/en/simulations/browse" target="_blank" style="display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 1px solid rgba(255,255,255,0.6); color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; text-decoration: none; transition: all 0.3s ease;"
-                    onmouseover="this.style.background='#ffffff'; this.style.color='#1b7cb9'"
-                    onmouseout="this.style.background='transparent'; this.style.color='#ffffff'">SIMULATE NOW</a>
-            </div>
-        </div>
-
-        <!-- Slide 3:  -->
-        <div class="banner-slide" style="position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: opacity 1s ease;">
-            <img src="https://i.ytimg.com/vi/VJg37fVPy9I/maxresdefault.jpg" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
-            <div style="position: absolute; inset: 0; background: linear-gradient(to left, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.0) 100%);"></div>
-            <div style="position: absolute; top: 0; right: 0; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 20px 50px; max-width: 550px;">
-                <h2 style="color: #ffffff; font-size: 34px; font-weight: 900; text-transform: uppercase; letter-spacing: -1px; line-height: 1.1; margin-bottom: 14px;">Use Google Notebook</h2>
-                <p style="color: rgba(255,255,255,0.8); font-size: 14px; line-height: 1.6; margin-bottom: 22px;">Google Notebook is a powerful tool for organizing and sharing your ideas and notes.</p>
-                <a href="https://notebook.google.com/" target="_blank" style="display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 1px solid rgba(255,255,255,0.6); color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; text-decoration: none; transition: all 0.3s ease;"
-                    onmouseover="this.style.background='#ffffff'; this.style.color='#1b7cb9'"
-                    onmouseout="this.style.background='transparent'; this.style.color='#ffffff'">USE NOTEBOOK</a>
-            </div>
-        </div>
-
-        <!-- Slide 4:-->
-        <div class="banner-slide" style="position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: opacity 1s ease;">
-            <img src="https://www.nasa.gov/wp-content/uploads/2020/08/48014186602_ea519c68f0_o.jpg?resize=2000,1500" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;">
-            <div style="position: absolute; inset: 0; background: linear-gradient(to left, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 50%, rgba(0,0,0,0.0) 100%);"></div>
-            <div style="position: absolute; top: 0; right: 0; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right; padding: 20px 50px; max-width: 550px;">
-                <h2 style="color: #ffffff; font-size: 34px; font-weight: 900; text-transform: uppercase; letter-spacing: -1px; line-height: 1.1; margin-bottom: 14px;">NASA STEM Opportunities and Activities For Students</h2>
-                <p style="color: rgba(255,255,255,0.8); font-size: 14px; line-height: 1.6; margin-bottom: 22px;">Multiple challenges and opportunities reaching a broad audience of middle and high schools, colleges, and universities across the nation.</p>
-                <a href="https://www.nasa.gov/learning-resources/nasa-stem-opportunities-activities/" target="_blank" style="display: inline-flex; align-items: center; gap: 10px; background: transparent; border: 1px solid rgba(255,255,255,0.6); color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 12px 24px; text-decoration: none; transition: all 0.3s ease;"
-                    onmouseover="this.style.background='#ffffff'; this.style.color='#1b7cb9'"
-                    onmouseout="this.style.background='transparent'; this.style.color='#ffffff'">EXPLORE</a>
-            </div>
-        </div>
-
-        <!-- Dots -->
-        <div class="carousel-dots" style="position: absolute; bottom: 20px; right: 50px; z-index: 5; display: flex; gap: 8px;">
-            <span class="dot active" data-index="0" style="width: 10px; height: 10px; border-radius: 50%; background: #ffffff; cursor: pointer; transition: 0.3s;"></span>
-            <span class="dot" data-index="1" style="width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.4); cursor: pointer; transition: 0.3s;"></span>
-            <span class="dot" data-index="2" style="width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.4); cursor: pointer; transition: 0.3s;"></span>
-            <span class="dot" data-index="3" style="width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,0.4); cursor: pointer; transition: 0.3s;"></span>
-        </div>
-
+    <div class="hx-content">
+        <p class="hx-label">ডিসেম্বর ২০২৬</p>
+        <h1 class="hx-title">বিজয়ের মাস</h1>
+        <p class="hx-text">ডিসেম্বর—বাঙালির গৌরব, আত্মত্যাগ ও বিজয়ের এক অনন্য অধ্যায়। দীর্ঘ নয় মাসের রক্তক্ষয়ী মুক্তিযুদ্ধের মধ্য দিয়ে ১৯৭১ সালের ১৬ ডিসেম্বর অর্জিত হয়েছিল আমাদের মহান বিজয়। এই বিজয় কেবল একটি ভূখণ্ডের স্বাধীনতা নয়, এটি একটি জাতির সাহস, আত্মমর্যাদা ও অদম্য প্রত্যয়ের প্রতীক।</p>
+        <a href="https://en.wikipedia.org/wiki/Bangladesh" target="_blank" class="hx-btn"
+           onmouseover="this.style.background='#014834'; this.style.color='#F42A41'; this.style.borderColor='#014834'"
+           onmouseout="this.style.background='transparent'; this.style.color='#ffffff'; this.style.borderColor='#ffffff'">◉ BANGLADESH</a>
     </div>
+</section>
+
+
+        <!-- ===== MID FEATURE BANNER START ===== -->
+
+<style>
+  .mf-outer { width: 100%; padding: 15px 8px; background: #000000; box-sizing: border-box; }
+  .mf-box { max-width: 1520px; margin: 0 auto; background: #0b0b0d; border-radius: 24px; padding: 40px; display: grid; grid-template-columns: 420px 1fr; gap: 40px; height: 640px; box-shadow: 0 10px 30px rgba(0,0,0,.15); box-sizing: border-box; }
+  .mf-list { display: flex; flex-direction: column; justify-content: center; min-height: 0; }
+  .mf-head { color: rgba(255,255,255,.5); font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 18px; }
+  .mf-item { position: relative; padding: 20px 0; border-top: 1px solid rgba(255,255,255,.12); cursor: pointer; }
+  .mf-item:last-child { border-bottom: 1px solid rgba(255,255,255,.12); }
+  .mf-row { display: flex; gap: 16px; align-items: baseline; }
+  .mf-num { color: rgba(255,255,255,.35); font-size: 13px; font-weight: 700; letter-spacing: 2px; transition: color .3s; }
+  .mf-title { color: rgba(255,255,255,.55); font-size: 22px; font-weight: 700; margin: 0; line-height: 1.25; font-family: 'Outfit', sans-serif; transition: color .3s; }
+  .mf-item:hover .mf-title { color: rgba(255,255,255,.85); }
+  .mf-more { max-height: 0; overflow: hidden; opacity: 0; transition: max-height .5s ease, opacity .4s ease; }
+  .mf-more p { color: rgba(255,255,255,.7); font-size: 14px; line-height: 1.7; margin: 12px 0 16px 38px; font-family: 'Inter', sans-serif; }
+  .mf-more a { display: inline-block; margin-left: 38px; background: #ffcc00; color: #000; font-size: 12px; font-weight: 800; letter-spacing: 2px; padding: 11px 20px; text-decoration: none; text-transform: uppercase; }
+  .mf-item.active .mf-title, .mf-item.active .mf-num { color: #fff; }
+  .mf-item.active .mf-more { max-height: 260px; opacity: 1; }
+  .mf-bar { position: absolute; left: 0; top: -1px; height: 2px; width: 0; background: #ffcc00; }
+  .mf-item.active .mf-bar { animation: mfFill 6s linear forwards; }
+  .mf-paused .mf-item.active .mf-bar { animation-play-state: paused; }
+  @keyframes mfFill { to { width: 100%; } }
+
+  .mf-stage { position: relative; border-radius: 16px; overflow: hidden; height: 100%; min-height: 0; background: #000; }
+  .mf-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .8s ease; }
+  .mf-img.active { opacity: 1; }
+  .mf-stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.55), rgba(0,0,0,0) 45%); pointer-events: none; }
+  .mf-tag { position: absolute; left: 24px; bottom: 24px; z-index: 2; color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; padding: 8px 14px; border: 1px solid rgba(255,255,255,.5); border-radius: 30px; backdrop-filter: blur(6px); background: rgba(0,0,0,.3); }
+
+  @media (max-width: 768px) {
+    .mf-box { grid-template-columns: 1fr; padding: 20px; gap: 24px; height: auto; }
+    .mf-stage { order: -1; height: 260px; }
+    .mf-list { min-height: 560px; justify-content: flex-start; }
+    .mf-title { font-size: 18px; }
+    .mf-more p, .mf-more a { margin-left: 0; }
+  }
+</style>
+
+<div id="mid-feature-banner" class="mf-outer home-only-section">
+  <div class="mf-box" id="mf-box">
+    <div class="mf-list" id="mf-list"></div>
+    <div class="mf-stage" id="mf-stage"><div class="mf-tag" id="mf-tag"></div></div>
+  </div>
+  <!-- পুরনো scripts.js এর error ঠেকানোর জন্য, লুকানো -->
+  <div class="banner-carousel" style="display:none"><div class="banner-slide active"></div><span class="dot active" data-index="0"></span></div>
 </div>
+
+<script>
+  (function () {
+    var items = [
+      ["https://img.youtube.com/vi/_yT0QLD4B-U/maxresdefault.jpg", "Space", "Take a space selfie", "Take a selfie in space by Mark Rober's SAT GUS satellite!", "Visit", "https://www.spaceselfie.com/"],
+      ["https://imgs.search.brave.com/a6mGPeSG_JDzqmIRWpRPfmn-KyRc-0jJW1A0iOV_vRI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9odW5k/cmVkLm9yZy9yYWls/cy9hY3RpdmVfc3Rv/cmFnZS9yZXByZXNl/bnRhdGlvbnMvcmVk/aXJlY3QvZXlKZmNt/RnBiSE1pT25zaWJX/VnpjMkZuWlNJNklr/SkJhSEJCTldwb1FW/RTlQU0lzSW1WNGND/STZiblZzYkN3aWNI/VnlJam9pWW14dlls/OXBaQ0o5ZlE9PS0t/NmUzNzA5ZDBiNjhm/N2I3NjZjOGRhN2M4/NzFkYWU4NmZiMjE0/ZTJkYy9leUpmY21G/cGJITWlPbnNpYldW/emMyRm5aU0k2SWtK/QmFEZENlbTlNV20w/NWVXSlhSakJUVTBs/SlkwYzFia0pxYjBk/U1ZsRTJSVzVLYkdN/eWJEWmFWamt3WWpF/NWJXRllVbUpDTW10/RFdVRk9jRUZ0UVVR/aUxDSmxlSEFpT201/MWJHd3NJbkIxY2lJ/NkluWmhjbWxoZEds/dmJpSjlmUT09LS04/Y2RjMDY2ZGQ0YjUy/M2VlYmFmMDU3YTM1/MTBiMjAwOTAzOTk2/OTBhL1NjcmVlbnNo/b3QlMjAyMDI2LTA0/LTA3JTIwYXQlMjA4/LjUxLjUxJUUyJTgw/JUFGQU0ucG5n", "Simulation", "Interactive Simulations for Science and Math", "PhET sims are based on extensive education research and engage students through an intuitive, game-like environment where students learn through exploration and discovery.", "Simulate now", "https://phet.colorado.edu/en/simulations/browse"],
+      ["https://join.army.mil.bd/upl/img/slider/02.jpg", "Defence", "Join Bangladesh Army", "Join the Bangladesh Army as an Officer", "Learn more", "https://join.army.mil.bd/#apply_now"],
+      ["https://www.nasa.gov/wp-content/uploads/2020/08/48014186602_ea519c68f0_o.jpg?resize=2000,1500", "NASA", "NASA STEM Opportunities and Activities For Students", "Multiple challenges and opportunities reaching a broad audience of middle and high schools, colleges, and universities across the nation.", "Explore", "https://www.nasa.gov/learning-resources/nasa-stem-opportunities-activities/"]
+    ];
+
+    var box = document.getElementById("mf-box");
+    var list = document.getElementById("mf-list");
+    var stage = document.getElementById("mf-stage");
+    var tag = document.getElementById("mf-tag");
+    var cur = 0;
+
+    var html = '<div class="mf-head">Featured</div>';
+    items.forEach(function (d, i) {
+      html += '<div class="mf-item"><span class="mf-bar"></span>' +
+        '<div class="mf-row"><span class="mf-num">0' + (i + 1) + '</span><h3 class="mf-title">' + d[2] + '</h3></div>' +
+        '<div class="mf-more"><p>' + d[3] + '</p><a href="' + d[5] + '" target="_blank">' + d[4] + '</a></div></div>';
+      stage.insertAdjacentHTML("afterbegin", '<img class="mf-img" src="' + d[0] + '" alt="">');
+    });
+    list.innerHTML = html;
+
+    var els = list.querySelectorAll(".mf-item");
+    var imgs = Array.prototype.slice.call(stage.querySelectorAll(".mf-img")).reverse();
+
+    function show(n) {
+      cur = (n + items.length) % items.length;
+      els.forEach(function (e, i) { e.classList.toggle("active", i === cur); });
+      imgs.forEach(function (e, i) { e.classList.toggle("active", i === cur); });
+      tag.textContent = items[cur][1];
+    }
+
+    els.forEach(function (e, i) {
+      e.addEventListener("click", function (ev) {
+        if (ev.target.tagName === "A") return;
+        if (i !== cur) show(i);
+      });
+    });
+
+    box.addEventListener("animationend", function (e) {
+      if (e.animationName === "mfFill") show(cur + 1);
+    });
+    box.addEventListener("mouseenter", function () { box.classList.add("mf-paused"); });
+    box.addEventListener("mouseleave", function () { box.classList.remove("mf-paused"); });
+
+    show(0);
+  })();
+</script>
+<!-- ===== MID FEATURE BANNER END ===== -->
+
+
     
     <!-- ===== COVERFLOW START: What to Watch & Movies to Watch ===== -->
 <style>
@@ -901,10 +953,10 @@ True adventure begins the moment we decide not to turn back.</p>
             </div>
             <div class="footer-founder">
                 <h3 class="founder-name">Maruf Raihan</h3>
-                <p class="founder-title">Founder, Sikkhagrontho</p>
+                <p class="founder-title">Founder & CEO, Sikkhagrontho</p>
             </div>
             <div class="footer-bottom">
-                <p class="copyright-text">© 2026 Sikkhagrontho. All rights reserved. | This application is suitable for <b>Desktop use only</b>.</p>
+                <p class="copyright-text">© 2026 Sikkhagrontho. All rights reserved. | Use a <b>Desktop</b> for a better experience.</p>
             </div>
         </div>
     </footer>
@@ -989,15 +1041,37 @@ True adventure begins the moment we decide not to turn back.</p>
     left: 0;
     width: 100%;
     z-index: 1000;
-    background: linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0)) !important;
+    background: transparent !important;
     box-shadow: none !important;
     border-bottom: none !important;
     backdrop-filter: none !important;
     transition: transform 0.35s ease, background 0.3s ease;
   }
   .navbar.nav-transparent.nav-solid {
-  background: linear-gradient(to bottom, rgba(0,0,0,0.85), rgba(0,0,0,0)) !important;
+  background: transparent !important;
 }
+
+.navbar.nav-transparent::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 170px;
+  background: linear-gradient(to bottom,
+  rgba(0,0,0,0.9) 0%,
+  rgba(0,0,0,0.75) 15%,
+  rgba(0,0,0,0.5) 35%,
+  rgba(0,0,0,0.25) 55%,
+  rgba(0,0,0,0.1) 75%,
+  rgba(0,0,0,0) 100%);
+  pointer-events: none;
+  z-index: -1;
+}
+.navbar.nav-transparent.nav-solid::before {
+  height: 110px;
+}
+
   .navbar.nav-transparent.nav-hidden {
     transform: translateY(-100%);
   }
